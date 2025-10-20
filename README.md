@@ -5,6 +5,7 @@ but there are many tools that work exclusively with the OpenAI API.
 
 This project provides a personal OpenAI-compatible endpoint for free.
 
+更多项目功能说明（中文）：[docs/FEATURES.zh-CN.md](docs/FEATURES.zh-CN.md)
 
 ## Serverless?
 
